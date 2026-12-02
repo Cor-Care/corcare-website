@@ -28,12 +28,13 @@ export const clinic = {
 } as const;
 
 // Official social profiles, supplied 19 Nov 2026; Instagram and X added
-// 25 Nov 2026. Shown in the footer and listed as `sameAs` in the homepage
+// 25 Nov 2026; Instagram changed to @corcare.official 3 Dec 2026. Shown in
+// the footer and listed as `sameAs` in the homepage
 // JSON-LD, so each entry must be the profile itself (not a post or photo).
 // The footer shows each as its official logo (components/SocialIcon.tsx).
 export const socialLinks = [
   { id: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61596829883145' },
-  { id: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/thecorcare/' },
+  { id: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/corcare.official/' },
   { id: 'x', label: 'X', href: 'https://x.com/thecorcare' },
   { id: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/company/145456710/' },
   { id: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/@thecorcare' },
