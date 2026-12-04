@@ -145,9 +145,9 @@ test('always-open paths match whole segments only', () => {
 test('maintenance page: default copy, escaped owner text, call buttons', () => {
   const page = maintenanceHtml(null);
   assert.ok(page.includes(DEFAULT_MAINTENANCE_MESSAGE));
-  assert.equal(DEFAULT_MAINTENANCE_MESSAGE, 'Cor Care is temporarily unavailable. Please call 0326 2000341.');
+  assert.equal(DEFAULT_MAINTENANCE_MESSAGE, 'Cor Care is temporarily unavailable. Please call 0325 6965662.');
   assert.ok(page.includes('tel:1122'));
-  assert.ok(page.includes('tel:+923262000341'));
+  assert.ok(page.includes('tel:+923256965662'));
   assert.ok(maintenanceHtml('<b>x</b> & "y"').includes('&lt;b&gt;x&lt;/b&gt; &amp; &quot;y&quot;'));
 });
 

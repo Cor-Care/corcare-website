@@ -9,8 +9,8 @@
 // nothing is ever fetched.
 // Same file in corcare-website, corcare-portal and corcare-crm/web.
 
-export const DEFAULT_MAINTENANCE_MESSAGE = 'Cor Care is temporarily unavailable. Please call 0326 2000341.';
-const CLINIC_PHONE_TEL = '+923262000341';
+export const DEFAULT_MAINTENANCE_MESSAGE = 'Cor Care is temporarily unavailable. Please call 0325 6965662.';
+const CLINIC_PHONE_TEL = '+923256965662';
 const EMERGENCY_TEL = '1122';
 const TTL_MS = 30_000;
 /** How long an expired state may still answer while the refresh runs; older = wait for it. */
@@ -116,7 +116,7 @@ a{display:block;margin:10px auto;padding:14px 18px;border-radius:999px;text-deco
 .call{background:#072262;color:#fff}.sos{background:#D80505;color:#fff}
 </style></head>
 <body><main><h1>Cor Care</h1><p>${text}</p>
-<a class="call" href="tel:${CLINIC_PHONE_TEL}">Call the clinic: 0326 2000341</a>
+<a class="call" href="tel:${CLINIC_PHONE_TEL}">Call the clinic: 0325 6965662</a>
 <a class="sos" href="tel:${EMERGENCY_TEL}">Emergency? Call 1122</a>
 </main></body></html>`;
 }

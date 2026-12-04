@@ -9,10 +9,13 @@ export const clinic = {
   doctorName: 'Dr. Zeeshan Malik',
   doctorCreds: 'MBBS, FCPS (Cardiology) · Consultant Interventional Cardiologist',
   pmdcNumber: '45087-P',
-  phone: '+92 326 2000341',
-  phoneHref: 'tel:+923262000341',
-  whatsappHref: 'https://wa.me/923312000311',
-  whatsappDisplay: '+92 331 2000311',
+  // One clinic number for calls and WhatsApp, set by the owner 4 Dec 2026
+  // (was 0326 2000341 to call, 0331 2000311 on WhatsApp). Dr. Zeeshan's own
+  // number stays only on card.thecorcare.com.
+  phone: '+92 325 6965662',
+  phoneHref: 'tel:+923256965662',
+  whatsappHref: 'https://wa.me/923256965662',
+  whatsappDisplay: '+92 325 6965662',
   email: 'care@thecorcare.com',
   emergencyNumber: '1122',
   emergencyHref: 'tel:1122',
